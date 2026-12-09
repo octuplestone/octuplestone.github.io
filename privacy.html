@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy</title>
+  <meta name="description" content="Privacy policy for Millus Development and the Millus Prospecting application.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← Millus Development</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="lede">Last updated December 8, 2026</p>
+
+    <p>This policy covers Millus Development ("we") and Millus Prospecting, an internal application we use to contact local businesses about website services. Millus Prospecting is used only by Millus Development, with our own Google account. It is not offered to the public.</p>
+
+    <h2>Google user data the application accesses</h2>
+    <p>Millus Prospecting connects to our own Gmail account through the Gmail API with two permissions:</p>
+    <ul>
+      <li><strong>Send email</strong> (<code>gmail.send</code>): to send our outreach emails and a daily summary to ourselves.</li>
+      <li><strong>Read email</strong> (<code>gmail.readonly</code>): to find replies to the outreach emails the application sent, so we can follow up with interested businesses and honor opt-out requests.</li>
+    </ul>
+
+    <h2>How the data is used</h2>
+    <ul>
+      <li>The application reads only messages in conversations it started, plus delivery-failure notices for those emails.</li>
+      <li>The text of a reply is sent to Anthropic's Claude API to label it as interested, a question, not interested, or an automatic reply. It is not used to train AI models.</li>
+      <li>Business names, addresses, phone numbers and publicly listed email addresses come from the Google Places API and public search results. They are used only to contact that business once.</li>
+    </ul>
+
+    <h2>Storage and sharing</h2>
+    <ul>
+      <li>Records of emails sent, replies, and the do-not-contact list are kept in a private database that only Millus Development can access.</li>
+      <li>We do not sell, rent or share this data with anyone, and we do not use it for advertising.</li>
+      <li>Business details obtained from Google Places are deleted after 30 days, except the Google place ID, which is kept to make sure we never contact the same business twice.</li>
+    </ul>
+
+    <h2>Limited Use</h2>
+    <p>Millus Prospecting's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>If we contacted your business</h2>
+    <p>Reply "no thanks" to any of our emails and we will never contact you again. You can also ask us to delete the information we hold about your business by replying to our email or contacting us below.</p>
+
+    <h2>Revoking access</h2>
+    <p>The account owner can remove Millus Prospecting's access to Gmail at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+    <h2>Contact</h2>
+    <p>
+      Millus Development, Nashville, Tennessee<br>
+      615-713-8397
+    </p>
+
+    <footer>© 2026 Millus Development</footer>
+  </main>
+</body>
+</html>
