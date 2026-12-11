@@ -27,7 +27,7 @@
     <p>The application reads only:</p>
     <ul>
       <li>Messages in email conversations that began with one of our outreach emails.</li>
-      <li>New emails from addresses we have sent outreach to, so an opt-out sent as a separate email is still honored.</li>
+      <li>For new emails from addresses we have sent outreach to (not replies in our conversation): only the sender, subject line and Gmail's short preview, to catch an opt-out sent as a separate email. The body of these emails is not read, stored, or sent to Claude.</li>
       <li>Delivery-failure notices (from "mailer-daemon" or "postmaster"), including their text, to match a bounce to the address that failed.</li>
       <li>The status of its own drafts and the date and recipient of messages we sent from them.</li>
     </ul>
@@ -37,8 +37,8 @@
     <ul>
       <li><strong>Google</strong> (Places API): business names, addresses, phone numbers, ratings, review counts and listed websites. Google also provides Gmail.</li>
       <li><strong>Brave</strong> (Search API): we search for a business's name and town to find an email address the business publishes on its own website domain.</li>
-      <li><strong>Anthropic</strong> (Claude API): drafts each outreach email from the business details above, and labels replies (interested, question, not interested, or automatic reply). Under Anthropic's commercial terms, this data is not used to train its models.</li>
-      <li><strong>GitHub</strong>: runs the application and stores its database in a private repository that only Millus Development can access. Run logs and summary reports are kept there as private files for 30 days.</li>
+      <li><strong>Anthropic</strong> (Claude API): drafts each outreach email from the business details above, and labels replies within our outreach conversations (interested, question, not interested, or automatic reply). We use the API under Anthropic's <a href="https://www.anthropic.com/legal/commercial-terms">Commercial Terms of Service</a>, which do not permit Anthropic to train its models on this content.</li>
+      <li><strong>GitHub</strong>: runs the application in our private repository. The database is kept as a single private file there (each save replaces the previous copy) that only Millus Development can access. Run logs and summary reports are kept there as private files for 30 days.</li>
     </ul>
     <p>We do not sell, rent or share this information with anyone else, and we do not use it for advertising.</p>
 
@@ -46,7 +46,8 @@
     <ul>
       <li><strong>Business details from Google Places</strong>, and the text of our outreach emails (which repeats those details): deleted after 30 days.</li>
       <li><strong>Text of replies</strong>: deleted after 180 days. The label (for example "not interested") and the date are kept.</li>
-      <li><strong>Logs and summary reports</strong>: deleted after 30 days.</li>
+      <li><strong>Logs and summary reports</strong>: deleted after 30 days. Each summary is also emailed to our own inbox, where it stays until we delete it.</li>
+      <li><strong>Unsent drafts</strong>: stay in our Gmail Drafts until we send or delete them. If you opt out before we send, the draft is deleted automatically.</li>
       <li><strong>Kept indefinitely</strong>: the email address we contacted, the Google place ID, a one-way hash of the phone number, the dates and status of our emails, and our do-not-contact list. We keep these only to make sure we never contact a business twice and always honor opt-outs.</li>
     </ul>
 
